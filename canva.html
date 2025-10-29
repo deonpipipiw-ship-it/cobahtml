@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Mengedit di Canva</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #2ba8e2, #3fd3c7);
+            color: #080808;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: #050016;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            position: relative;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            color: #00c4cc;
+            margin-bottom: 20px;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        
+        .tutorial {
+            flex: 1;
+            min-width: 300px;
+            padding: 25px;
+            background: #f0f4ff;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        
+        .example {
+            flex: 1;
+            min-width: 300px;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #5d3fd3;
+            margin: 20px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #00c4cc;
+        }
+        
+        h3 {
+            color: #5d3fd3;
+            margin: 15px 0 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        .step {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid #5d3fd3;
+        }
+        
+        .step-number {
+            display: inline-block;
+            background: #5d3fd3;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .canva-interface {
+            background: #2c2c2c;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+        
+        .menu-bar {
+            background: #333;
+            padding: 10px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        
+        .menu-item {
+            color: white;
+            padding: 5px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        
+        .menu-item:hover {
+            background: #00c4cc;
+        }
+        
+        .toolbar {
+            background: #444444;
+            width: 60px;
+            height: 300px;
+            border-radius: 5px;
+            padding: 10px 5px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            float: left;
+            margin-right: 15px;
+        }
+        
+        .tool {
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        
+        .tool:hover {
+            background: #00c4cc;
+        }
+        
+        .canvas-area {
+            background: white;
+            height: 300px;
+            border-radius: 5px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .template {
+            width: 80%;
+            height: 250px;
+            margin: 20px auto;
+            background: linear-gradient(135deg, #eff3055e 0%, #f73a06 100%);
+            border-radius: 10px;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .template-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #f0f5ef;
+            margin-bottom: 15px;
+        }
+        
+        .template-subtext {
+            color: #00bdad;
+            font-size: 16px;
+        }
+        
+        .edit-btn {
+            background: #070c00;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        
+        .edit-btn:hover {
+            background: #00c4cc;
+        }
+        
+        .tips {
+            background: #e6f7ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #00c4cc;
+        }
+        
+        .tips h3 {
+            color: #00c4cc;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #5d3fd3;
+            color: white;
+            margin-top: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            .canva-interface {
+                height: 500px;
+            }
+            
+            .toolbar {
+                height: 400px;
+            }
+            
+            .canvas-area {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fab fa-canva"></i>
+                </div>
+                <h1>Panduan Mengedit di Canva</h1>
+                <p>Pelajari cara membuat dan mengedit desain menarik dengan Canva</p>
+            </div>
+        </header>
+        
+        <div class="content">
+            <div class="tutorial">
+                <h2>Langkah-Langkah Mengedit di Canva</h2>
+                
+                <div class="step">
+                    <h3><span class="step-number">1</span>Buat Akun Canva</h3>
+                    <p>Kunjungi <a href="https://www.canva.com/" target="_blank">canva.com</a> dan buat akun gratis menggunakan email, Google, atau Facebook.</p>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">2</span>Pilih Template</h3>
+                    <p>Setelah login, pilih jenis desain yang ingin dibuat (presentasi, poster, undangan, dll.) atau pilih template yang sesuai.</p>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">3</span>Edit Teks</h3>
+                    <p>Klik pada teks yang ingin diubah. Anda dapat mengubah font, ukuran, warna, dan alignment teks sesuai keinginan.</p>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">4</span>Ubah Gambar</h3>
+                    <p>Unggah gambar sendiri atau gunakan gambar dari perpustakaan Canva. Drag and drop untuk menempatkannya.</p>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">5</span>Customisasi Layout</h3>
+                    <p>Atur ulang elemen, ubah latar belakang, tambahkan bentuk, garis, atau ikon untuk memperindah desain.</p>
+                </div>
+                
+                <div class="step">
+                    <h3><span class="step-number">6</span>Unduh dan Bagikan</h3>
+                    <p>Setelah selesai, unduh desain dalam format PNG, JPG, atau PDF. Anda juga bisa membagikannya langsung dari Canva.</p>
+                </div>
+                
+                <div class="tips">
+                    <h3>Tips Penting</h3>
+                    <p><i class="fas fa-lightbulb"></i> Gunakan shortcut keyboard (Ctrl+C, Ctrl+V) untuk mempercepat workflow</p>
+                    <p><i class="fas fa-lightbulb"></i> Manfaatkan fitur "Group" untuk mengelola beberapa elemen sekaligus</p>
+                    <p><i class="fas fa-lightbulb"></i> Simpan desain secara berkala dengan menekan Ctrl+S</p>
+                </div>
+            </div>
+            
+            <div class="example">
+                <h2>Simulasi Editor Canva</h2>
+                
+                <div class="canva-interface">
+                    <div class="menu-bar">
+                        <div class="menu-item">File</div>
+                        <div class="menu-item">Edit</div>
+                        <div class="menu-item">View</div>
+                        <div class="menu-item">Insert</div>
+                        <div class="menu-item">Text</div>
+                        <div class="menu-item">Download</div>
+                        <div class="menu-item">Share</div>
+                         
+                    </div>
+                    
+                    <div class="toolbar">
+                        <div class="tool" title="Select"><i class="fas fa-mouse-pointer"></i></div>
+                        <div class="tool" title="Text"><i class="fas fa-font"></i></div>
+                        <div class="tool" title="Uploads"><i class="fas fa-upload"></i></div>
+                        <div class="tool" title="Elements"><i class="fas fa-shapes"></i></div>
+                        <div class="tool" title="Background"><i class="fas fa-image"></i></div>
+                        <div class="tool" title="Draw"><i class="fas fa-pencil-alt"></i></div>
+                    </div>
+                    
+                    <div class="canvas-area">
+                        <div class="template">
+                            <div class="template-text" contenteditable="true">Ubah Teks Ini</div>
+                            <div class="template-subtext" contenteditable="true">Klik untuk mengedit teks seperti di Canva</div>
+                            <button class="edit-btn">Ubah Warna</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <h3>Fitur Canva yang Perlu Diketahui</h3>
+                <ul>
+                    <li><strong>Templates</strong> - Ribuan template siap pakai untuk berbagai keperluan</li>
+                    <li><strong>Stock Photos</strong> - Perpustakaan gambar dengan jutaan foto berkualitas</li>
+                    <li><strong>Elements</strong> - Ikon, ilustrasi, dan bentuk untuk memperindah desain</li>
+                    <li><strong>Text Effects</strong> - Berbagai efek teks yang dapat disesuaikan</li>
+                    <li><strong>Collaboration</strong> - Berkolaborasi dengan tim dalam waktu nyata</li>
+                    <li><strong>Collaboration</strong> - Berkolaborasi dengan tim dalam waktu nyata</li>
+                    <li><strong>Template</strong> - 1. Template Siap Pakai
+Fungsi: Memudahkan pengguna dengan berbagai desain siap pakai untuk presentasi, poster, media sosial, kartu undangan, dan lainnya.</li>
+                </ul>
+                
+                <div class="tips">
+                    <h3>Menggunakan Canva untuk Pemula</h3>
+                    <p>Canva menawarkan versi gratis dengan fitur yang cukup lengkap untuk pemula. Untuk akses ke lebih banyak template dan fitur premium, Anda dapat berlangganan Canva Pro.</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 Panduan Canva untuk Pemula. Semua hak cipta dilindungi.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Script untuk mengubah warna template
+        document.querySelector('.edit-btn').addEventListener('click', function() {
+            const colors = [
+                'linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%)',
+                'linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%)',
+                'linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)',
+                'linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)'
+            ];
+            
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.querySelector('.template').style.background = randomColor;
+        });
+        
+        // Script untuk efek tool hover
+        const tools = document.querySelectorAll('.tool');
+        tools.forEach(tool => {
+            tool.addEventListener('click', function() {
+                tools.forEach(t => t.style.background = 'transparent');
+                this.style.background = '#00c4cc';
+            });
+        });
+    </script>
+</body>
+</html>
